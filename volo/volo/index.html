@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volo — Open Space Traffic Management</title>
+<meta name="description" content="Volo is an open-source Space Traffic Management project exploring orbital data and predictive orbital safety.">
+<meta property="og:title" content="Volo — Open-source Space Traffic Management">
+<meta property="og:description" content="Exploring orbital data and predictive orbital safety.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='none' stroke='%234FE3C1' stroke-width='8'/><circle cx='84' cy='50' r='9' fill='%234FE3C1'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Volo home">
+      <div class="brand-mark"></div>
+      <div>
+        <div class="brand-name">VOLO</div>
+        <div class="brand-sub">Orbital Traffic Control</div>
+      </div>
+    </a>
+    <div class="topbar-stats">
+      <div class="stat">
+        <div class="stat-label">Tracked Objects</div>
+        <div class="stat-value teal" id="stat-objects">—</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Active Conjunctions</div>
+        <div class="stat-value amber" id="stat-conj">—</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Collision Risk</div>
+        <div class="stat-value red" id="stat-risk">—</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <h1>Open-source space traffic management.</h1>
+    <p>Volo is an open-source Space Traffic Management project exploring orbital data and predictive orbital safety.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#scope-section">View the live scope</a>
+      <a class="btn" href="https://github.com/Maymoiz/volo" target="_blank" rel="noopener">Star on GitHub</a>
+    </div>
+  </section>
+
+  <main class="main" id="scope-section">
+    <section class="scope-panel" aria-label="Orbital shell view">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span class="eyebrow">Live Scope · Simulated</span>
+          Orbital Shell View
+        </div>
+        <div class="legend">
+          <span><span class="dot teal"></span>Nominal</span>
+          <span><span class="dot amber"></span>Caution</span>
+          <span><span class="dot red"></span>Conjunction</span>
+        </div>
+      </div>
+      <div class="scope-wrap">
+        <canvas id="scope" role="img" aria-label="Animated simulation of objects orbiting in LEO, MEO and GEO shells"></canvas>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="side-section">
+        <div class="side-title">Conjunction Alerts <span class="count" id="alert-count">0</span></div>
+        <div id="alerts" aria-live="polite"></div>
+      </div>
+      <div class="side-section">
+        <div class="side-title">Launch Queue <span class="badge">MOCK FEED</span></div>
+        <div id="queue"></div>
+      </div>
+      <div class="side-section">
+        <div class="side-title">Traffic Log</div>
+        <div id="log"></div>
+      </div>
+    </aside>
+  </main>
+
+  <section class="about" id="about">
+    <div class="about-grid">
+      <article>
+        <h2>Explore orbital data</h2>
+        <p>Visualise objects across LEO, MEO and GEO shells, from active satellites to debris fragments, in one scope.</p>
+      </article>
+      <article>
+        <h2>Predict conjunctions</h2>
+        <p>Screen object pairs for close approaches and flag them by risk level before they become incidents.</p>
+      </article>
+      <article>
+        <h2>Build it with us</h2>
+        <p>Volo is open source. Read the code, open an issue, or send a pull request on GitHub.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <span>VOLO v0.1 — prototype, simulated data only. Not connected to any live tracking network.</span>
+    <span>
+      <a href="https://github.com/Maymoiz/volo" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="#about">About</a> ·
+      <a href="LICENSE">MIT License</a>
+    </span>
+  </footer>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/scope.js"></script>
+<script src="assets/js/panels.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
