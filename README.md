@@ -45,7 +45,7 @@ python3 -m http.server 8000
 1. Push this folder to a GitHub repository.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. Your site will appear at `https://Maymoiz.github.io/REPO-NAME/`.
+4. Your site will appear at `https://Maymoiz.github.io/Volo/`.
 
 ## Roadmap
 
